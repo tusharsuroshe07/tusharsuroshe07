@@ -14,7 +14,7 @@
   </a>
 </p>
 
-### AI • Full-Stack Development • Backend Engineering
+### AI • Full-Stack Development • 
 
 *I enjoy turning ideas into practical applications — from intelligent AI-powered tools to reliable web experiences and backend systems.*
 
