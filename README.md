@@ -117,9 +117,6 @@
   <img src="https://streak-stats.demolab.com?user=tusharsuroshe07&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tusharsuroshe07&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph"/>
-</div>
 
 ---
 
