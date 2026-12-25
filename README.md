@@ -104,19 +104,6 @@
   </tr>
 </table>
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tusharsuroshe07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharsuroshe07&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=tusharsuroshe07&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</div>
-
 
 ---
 
