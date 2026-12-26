@@ -62,7 +62,7 @@
 <table>
   <tr>
     <td width="50%">
-      <h3>🤖 TS AI Code Editor</h3>
+      <h3>🤖 AI Code Editor</h3>
       <p>A browser-based coding environment featuring a Monaco editor, multi-language support, an AI assistant concept, and developer-focused tools.</p>
       <p><a href="https://github.com/tusharsuroshe07/TS-Ai-Code-Editor">View repository →</a></p>
       <sub>JavaScript · React · Monaco Editor · Vite</sub>
